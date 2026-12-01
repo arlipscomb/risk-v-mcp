@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [{
+    "name": "QEMU RV64",
+    "type": "cppdbg",
+    "request": "launch",
+    "program": "${workspaceFolder}/kernel.elf",
+    "cwd": "${workspaceFolder}",
+    "MIMode": "gdb",
+    "miDebuggerPath": "/usr/bin/riscv64-elf-gdb",
+    "miDebuggerServerAddress": "localhost:1234",
+    "stopAtEntry": true
+  }]
+}
